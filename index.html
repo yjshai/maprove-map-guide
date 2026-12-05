@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Park Visitor Map Checklist and Print Label Calculator | MapRove</title>
+  <meta name="description" content="Review entrances, walking routes and landmarks before publishing a park visitor map. Calculate the printed height of a label from its image size.">
+  <link rel="canonical" href="https://yjshai.github.io/maprove-map-guide/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Park Visitor Map Checklist and Print Label Calculator">
+  <meta property="og:description" content="A practical review checklist for park maps, with a calculator for printed label height.">
+  <meta property="og:url" content="https://yjshai.github.io/maprove-map-guide/">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./print-check.js" defer></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "url": "https://yjshai.github.io/maprove-map-guide/",
+    "name": "Park Visitor Map Checklist and Print Label Calculator",
+    "description": "A practical review checklist for park maps, with a calculator for printed label height.",
+    "inLanguage": "en",
+    "publisher": {"@type": "Organization", "name": "MapRove", "url": "https://map.yjshai.com/en"}
+  }
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="layout" aria-label="On this page">
+      <a href="#top">MapRove Field Guide</a>
+      <a href="#print-check">Print size calculator</a>
+    </nav>
+  </header>
+  <main class="layout" id="top">
+    <header class="intro">
+      <h1>Park visitor map checklist</h1>
+      <p>Review an illustrated visitor map before it goes on a sign, into a brochure or onto a phone. Test one real trip from arrival to destination and check the final artwork at the size visitors will see.</p>
+    </header>
+
+    <section aria-labelledby="route-heading">
+      <h2 id="route-heading">Trace a visitor’s first walk</h2>
+      <div class="steps">
+        <article>
+          <h3>Choose an arrival point</h3>
+          <p>Start where the visitor actually enters. Show the path from the car park, bus stop or street when it helps them find the entrance. Use a name that matches the signs on site.</p>
+        </article>
+        <article>
+          <h3>Draw the places people make a choice</h3>
+          <p>Check each junction, bridge or gate on the walk. At a fork, draw a landmark the visitor can see before deciding where to turn. Keep the route and its label clear of the illustration.</p>
+        </article>
+        <article>
+          <h3>Verify connections and facilities</h3>
+          <p>Ask the site team to confirm the route, its crossings and any restrictions. Give facilities consistent symbols and make sure each symbol appears in the legend.</p>
+        </article>
+      </div>
+      <aside class="example" aria-labelledby="example-heading">
+        <h3 id="example-heading">Example walk from the south gate to the picnic lawn</h3>
+        <p>Draw the boardwalk and footbridge as two distinct pieces of the route. Label the picnic lawn beyond the crossing and put the toilet symbol beside the shelter. Ask someone unfamiliar with the map to trace the crossing and point to the toilets. Revise the first place they hesitate.</p>
+      </aside>
+    </section>
+
+    <section class="calculator" id="print-check" aria-labelledby="print-heading">
+      <h2 id="print-heading">Check the printed height of a label</h2>
+      <p>Measure a label on the exported image and enter the width the image will occupy on paper, excluding any margins outside the image.</p>
+      <form id="print-size">
+        <div class="inputs">
+          <label for="image-width">Image width (px)
+            <input id="image-width" type="number" min="1" step="1" value="2400" required>
+          </label>
+          <label for="printed-width">Printed image width (mm)
+            <input id="printed-width" type="number" min="0.1" step="any" value="400" required>
+          </label>
+          <label for="label-height">Measured label height (px)
+            <input id="label-height" type="number" min="0.1" step="any" value="18" required>
+          </label>
+        </div>
+        <output id="print-result" for="image-width printed-width label-height" aria-live="polite">Estimated label height: 3 mm</output>
+      </form>
+      <noscript><p>To calculate a different size, multiply the label height in pixels by the printed image width and divide by the image width in pixels.</p></noscript>
+      <p class="note">This is the projected height of the measured lettering. Proof the map at its final scale and check contrast and legibility from the intended viewing distance.</p>
+    </section>
+
+    <section aria-labelledby="handoff-heading">
+      <h2 id="handoff-heading">Check before handing over the map</h2>
+      <ul class="checklist">
+        <li>Use the same names at the destination, on the map and in the legend.</li>
+        <li>Keep the route, access notes and key junctions readable at the final size.</li>
+        <li>Show the starting point when the map is installed at a specific location.</li>
+        <li>Reopen the exported file and keep the editable project with the date of the site check.</li>
+      </ul>
+      <p>For a worked example with maps from a real place, see the <a href="https://map.yjshai.com/en/guides/make-a-custom-map">MapRove custom map tutorial</a>.</p>
+    </section>
+  </main>
+  <footer class="layout site-footer"><a href="https://github.com/yjshai/maprove-map-guide">Guide source on GitHub</a></footer>
+</body>
+</html>
