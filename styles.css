@@ -25,6 +25,8 @@ h2 { font-size: clamp(1.45rem, 4vw, 2rem); letter-spacing: -0.025em; }
 h3 { font-size: 1.05rem; }
 p { margin-block: 0 1rem; max-width: 68ch; }
 .intro p { color: var(--muted); font-size: 1.15rem; }
+.platform-link { display: inline-block; padding: 0.65rem 1rem; border-radius: 0.35rem; background: var(--accent); color: #fff; font-weight: 700; text-decoration: none; }
+.platform-link:hover { background: #123e31; text-decoration: underline; }
 section { margin-block: 2.3rem; }
 .steps { display: grid; gap: 1.4rem; margin-block: 1rem; }
 .steps article { border-top: 2px solid var(--line); padding-top: 0.9rem; }
@@ -46,7 +48,7 @@ output { display: block; margin-block: 1rem 0.55rem; color: var(--accent); font-
 
 @media print {
   :root { background: #fff; color: #000; }
-  .site-header, .site-footer { display: none; }
+  .site-header, .site-footer, .platform-link { display: none; }
   .layout { width: 100%; }
   .intro { padding-block: 0 0.6rem; }
   section { margin-block: 1.3rem; }
